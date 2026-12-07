@@ -2294,39 +2294,100 @@
         subject_needed_code: CP8
         subject_needed_name: MECANICA II
         needs: exam
+      - type: subject
+        subject_needed_code: CIM28
+        subject_needed_name: MECÁNICA CLÁSICA
+        needs: exam
   - type: logical
     logical_operator: or
     operands:
     - type: subject
-      subject_needed_code: 1152P
-      subject_needed_name: CREDITOS NO ACUM FISICA 2
+      subject_needed_code: '1021'
+      subject_needed_name: ALGEBRA LINEAL
       needs: exam
     - type: subject
-      subject_needed_code: 1153P
-      subject_needed_name: CREDITOS NO ACUM FISICA 3
+      subject_needed_code: SRN03
+      subject_needed_name: ALGEBRA LINEAL I
       needs: exam
     - type: subject
-      subject_needed_code: '1152'
-      subject_needed_name: FISICA 2
-      needs: course
+      subject_needed_code: CM14
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+      needs: exam
     - type: subject
-      subject_needed_code: '1153'
-      subject_needed_name: FISICA 3
-      needs: course
+      subject_needed_code: MAT33
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+      needs: exam
+    - type: subject
+      subject_needed_code: M9
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+      needs: exam
+    - type: subject
+      subject_needed_code: 1030P
+      subject_needed_name: CREDITOS NO ACUM GAL1
+      needs: exam
+    - type: subject
+      subject_needed_code: CP2
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL
+      needs: exam
+    - type: subject
+      subject_needed_code: CP23
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL (P. 74)
+      needs: exam
+    - type: subject
+      subject_needed_code: '1030'
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1
+      needs: exam
+    - type: subject
+      subject_needed_code: '1071'
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1
+      needs: exam
+    - type: subject
+      subject_needed_code: 171L
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1
+      needs: exam
+    - type: subject
+      subject_needed_code: 171Q
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1
+      needs: exam
+    - type: subject
+      subject_needed_code: '1053'
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1 (ANUAL)
+      needs: exam
+    - type: subject
+      subject_needed_code: GAL1P
+      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1 INTERACTIVA
+      needs: exam
+    - type: subject
+      subject_needed_code: AL
+      subject_needed_name: GEOMETRÍA Y ÁLGEBRA LINEAL
+      needs: exam
+    - type: subject
+      subject_needed_code: DMA03
+      subject_needed_name: GEOMETRÍA Y ÁLGEBRA LINEAL 1
+      needs: exam
+    - type: subject
+      subject_needed_code: RN407
+      subject_needed_name: MATEMATICA II
+      needs: exam
   - type: logical
     logical_operator: or
     operands:
     - type: subject
-      subject_needed_code: '1062'
-      subject_needed_name: CALCULO DIF. E INTEGRAL EN VARIAS VARIABLES
-      needs: course
-    - type: subject
-      subject_needed_code: 1062P
-      subject_needed_name: CREDITOS NO ACUM CDIVV
+      subject_needed_code: FF12
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
       needs: exam
-  - type: logical
-    logical_operator: or
-    operands:
+    - type: subject
+      subject_needed_code: FG
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+      needs: exam
+    - type: subject
+      subject_needed_code: F10
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+      needs: exam
+    - type: subject
+      subject_needed_code: 1120P
+      subject_needed_name: CREDITOS NO ACUM. FISICA GENERAL 1
+      needs: exam
     - type: subject
       subject_needed_code: 1151P
       subject_needed_name: CREDITOS NO ACUM FISICA 1
@@ -2343,9 +2404,68 @@
       subject_needed_code: '1151'
       subject_needed_name: FISICA 1
       needs: exam
+    - type: subject
+      subject_needed_code: '1171'
+      subject_needed_name: FISICA 1
+      needs: exam
+    - type: subject
+      subject_needed_code: CCT10
+      subject_needed_name: FÍSICA I
+      needs: exam
+    - type: subject
+      subject_needed_code: REF04
+      subject_needed_name: FÍSICA 1
+      needs: exam
+    - type: subject
+      subject_needed_code: RN252
+      subject_needed_name: FÍSICA 1 BIOCIENCIAS 2017
+      needs: exam
+    - type: subject
+      subject_needed_code: CP26
+      subject_needed_name: MECANICA GENERAL I (P. 74)
+      needs: exam
+    - type: subject
+      subject_needed_code: CP3
+      subject_needed_name: MECANICA I
+      needs: exam
+    - type: subject
+      subject_needed_code: CP17
+      subject_needed_name: MECANICA I (TRANSICION)
+      needs: exam
   - type: logical
     logical_operator: or
     operands:
+    - type: subject
+      subject_needed_code: '1062'
+      subject_needed_name: CALCULO DIF. E INTEGRAL EN VARIAS VARIABLES
+      needs: course
+    - type: subject
+      subject_needed_code: DMA06
+      subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN VARIAS VARIABLES
+      needs: course
+    - type: subject
+      subject_needed_code: SRN09
+      subject_needed_name: CÁLCULO II
+      needs: course
+    - type: subject
+      subject_needed_code: CAL2
+      subject_needed_name: CÁLCULO 2
+      needs: course
+    - type: subject
+      subject_needed_code: 1062P
+      subject_needed_name: CREDITOS NO ACUM CDIVV
+      needs: exam
+  - type: logical
+    logical_operator: or
+    operands:
+    - type: subject
+      subject_needed_code: CP1
+      subject_needed_name: ANALISIS MATEMATICO I
+      needs: exam
+    - type: subject
+      subject_needed_code: CP22
+      subject_needed_name: ANALISIS MATEMATICO I (P. 74)
+      needs: exam
     - type: subject
       subject_needed_code: '1061'
       subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
@@ -2355,8 +2475,24 @@
       subject_needed_name: CALCULO 1
       needs: exam
     - type: subject
+      subject_needed_code: '1070'
+      subject_needed_name: CALCULO 1
+      needs: exam
+    - type: subject
       subject_needed_code: '1052'
       subject_needed_name: CALCULO 1 (ANUAL)
+      needs: exam
+    - type: subject
+      subject_needed_code: DMA01
+      subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+      needs: exam
+    - type: subject
+      subject_needed_code: SRN02
+      subject_needed_name: CÁLCULO I
+      needs: exam
+    - type: subject
+      subject_needed_code: MAT33
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
       needs: exam
     - type: subject
       subject_needed_code: 1020P
@@ -2366,24 +2502,80 @@
       subject_needed_code: 1061P
       subject_needed_name: CREDITOS NO ACUM CDIV
       needs: exam
+    - type: subject
+      subject_needed_code: RN404
+      subject_needed_name: MATEMATICA I
+      needs: exam
   - type: logical
     logical_operator: or
     operands:
     - type: subject
-      subject_needed_code: 1030P
-      subject_needed_name: CREDITOS NO ACUM GAL1
+      subject_needed_code: FF12
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
       needs: exam
     - type: subject
-      subject_needed_code: '1030'
-      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1
+      subject_needed_code: FG2
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
       needs: exam
     - type: subject
-      subject_needed_code: '1053'
-      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1 (ANUAL)
+      subject_needed_code: F30
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
       needs: exam
     - type: subject
-      subject_needed_code: GAL1P
-      subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1 INTERACTIVA
+      subject_needed_code: F8
+      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+      needs: exam
+    - type: subject
+      subject_needed_code: 1152P
+      subject_needed_name: CREDITOS NO ACUM FISICA 2
+      needs: exam
+    - type: subject
+      subject_needed_code: 1153P
+      subject_needed_name: CREDITOS NO ACUM FISICA 3
+      needs: exam
+    - type: subject
+      subject_needed_code: CP13
+      subject_needed_name: ELECTROMAGNETISMO
+      needs: exam
+    - type: subject
+      subject_needed_code: '1121'
+      subject_needed_name: FISICA GENERAL 2
+      needs: course
+    - type: subject
+      subject_needed_code: CP43
+      subject_needed_name: FISICA III (P. 74)
+      needs: exam
+    - type: subject
+      subject_needed_code: '1152'
+      subject_needed_name: FISICA 2
+      needs: course
+    - type: subject
+      subject_needed_code: '1153'
+      subject_needed_name: FISICA 3
+      needs: course
+    - type: subject
+      subject_needed_code: CCT10
+      subject_needed_name: FÍSICA I
+      needs: course
+    - type: subject
+      subject_needed_code: CCT20
+      subject_needed_name: FÍSICA II
+      needs: course
+    - type: subject
+      subject_needed_code: SRN11
+      subject_needed_name: FÍSICA 2
+      needs: course
+    - type: subject
+      subject_needed_code: RN253
+      subject_needed_name: FÍSICA 2 BIOCIENCIAS 2017
+      needs: course
+    - type: subject
+      subject_needed_code: SRN26
+      subject_needed_name: FÍSICA 3
+      needs: course
+    - type: subject
+      subject_needed_code: CP12
+      subject_needed_name: TERMODINAMICA
       needs: exam
   subject_code: '1122'
   is_exam: false
@@ -2408,6 +2600,10 @@
         subject_needed_code: CP8
         subject_needed_name: MECANICA II
         needs: exam
+      - type: subject
+        subject_needed_code: CIM28
+        subject_needed_name: MECÁNICA CLÁSICA
+        needs: exam
   - type: logical
     logical_operator: or
     operands:
@@ -2418,11 +2614,251 @@
         logical_operator: or
         operands:
         - type: subject
+          subject_needed_code: '1062'
+          subject_needed_name: CALCULO DIF. E INTEGRAL EN VARIAS VARIABLES
+          needs: course
+        - type: subject
+          subject_needed_code: DMA06
+          subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN VARIAS VARIABLES
+          needs: course
+        - type: subject
+          subject_needed_code: SRN09
+          subject_needed_name: CÁLCULO II
+          needs: course
+        - type: subject
+          subject_needed_code: CAL2
+          subject_needed_name: CÁLCULO 2
+          needs: course
+        - type: subject
+          subject_needed_code: 1062P
+          subject_needed_name: CREDITOS NO ACUM CDIVV
+          needs: exam
+      - type: logical
+        logical_operator: or
+        operands:
+        - type: subject
+          subject_needed_code: FF12
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: FG2
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: F30
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: F8
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: 1152P
+          subject_needed_name: CREDITOS NO ACUM FISICA 2
+          needs: exam
+        - type: subject
+          subject_needed_code: 1153P
+          subject_needed_name: CREDITOS NO ACUM FISICA 3
+          needs: exam
+        - type: subject
+          subject_needed_code: CP13
+          subject_needed_name: ELECTROMAGNETISMO
+          needs: exam
+        - type: subject
+          subject_needed_code: '1121'
+          subject_needed_name: FISICA GENERAL 2
+          needs: course
+        - type: subject
+          subject_needed_code: CP43
+          subject_needed_name: FISICA III (P. 74)
+          needs: exam
+        - type: subject
+          subject_needed_code: '1152'
+          subject_needed_name: FISICA 2
+          needs: course
+        - type: subject
+          subject_needed_code: '1153'
+          subject_needed_name: FISICA 3
+          needs: course
+        - type: subject
+          subject_needed_code: CCT10
+          subject_needed_name: FÍSICA I
+          needs: course
+        - type: subject
+          subject_needed_code: CCT20
+          subject_needed_name: FÍSICA II
+          needs: course
+        - type: subject
+          subject_needed_code: SRN11
+          subject_needed_name: FÍSICA 2
+          needs: course
+        - type: subject
+          subject_needed_code: RN253
+          subject_needed_name: FÍSICA 2 BIOCIENCIAS 2017
+          needs: course
+        - type: subject
+          subject_needed_code: SRN26
+          subject_needed_name: FÍSICA 3
+          needs: course
+        - type: subject
+          subject_needed_code: CP12
+          subject_needed_name: TERMODINAMICA
+          needs: exam
+      - type: logical
+        logical_operator: or
+        operands:
+        - type: subject
+          subject_needed_code: CP1
+          subject_needed_name: ANALISIS MATEMATICO I
+          needs: exam
+        - type: subject
+          subject_needed_code: CP22
+          subject_needed_name: ANALISIS MATEMATICO I (P. 74)
+          needs: exam
+        - type: subject
+          subject_needed_code: '1061'
+          subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
+          needs: exam
+        - type: subject
+          subject_needed_code: '1020'
+          subject_needed_name: CALCULO 1
+          needs: exam
+        - type: subject
+          subject_needed_code: '1070'
+          subject_needed_name: CALCULO 1
+          needs: exam
+        - type: subject
+          subject_needed_code: '1052'
+          subject_needed_name: CALCULO 1 (ANUAL)
+          needs: exam
+        - type: subject
+          subject_needed_code: DMA01
+          subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+          needs: exam
+        - type: subject
+          subject_needed_code: SRN02
+          subject_needed_name: CÁLCULO I
+          needs: exam
+        - type: subject
+          subject_needed_code: MAT33
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: 1020P
+          subject_needed_name: CREDITOS NO ACUM CALCULO 1
+          needs: exam
+        - type: subject
+          subject_needed_code: 1061P
+          subject_needed_name: CREDITOS NO ACUM CDIV
+          needs: exam
+        - type: subject
+          subject_needed_code: RN404
+          subject_needed_name: MATEMATICA I
+          needs: exam
+      - type: logical
+        logical_operator: or
+        operands:
+        - type: subject
+          subject_needed_code: FF12
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: FG
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: F10
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: 1120P
+          subject_needed_name: CREDITOS NO ACUM. FISICA GENERAL 1
+          needs: exam
+        - type: subject
+          subject_needed_code: 1151P
+          subject_needed_name: CREDITOS NO ACUM FISICA 1
+          needs: exam
+        - type: subject
+          subject_needed_code: '1120'
+          subject_needed_name: FISICA GENERAL 1
+          needs: exam
+        - type: subject
+          subject_needed_code: '1170'
+          subject_needed_name: FISICA GENERAL 1
+          needs: exam
+        - type: subject
+          subject_needed_code: '1151'
+          subject_needed_name: FISICA 1
+          needs: exam
+        - type: subject
+          subject_needed_code: '1171'
+          subject_needed_name: FISICA 1
+          needs: exam
+        - type: subject
+          subject_needed_code: CCT10
+          subject_needed_name: FÍSICA I
+          needs: exam
+        - type: subject
+          subject_needed_code: REF04
+          subject_needed_name: FÍSICA 1
+          needs: exam
+        - type: subject
+          subject_needed_code: RN252
+          subject_needed_name: FÍSICA 1 BIOCIENCIAS 2017
+          needs: exam
+        - type: subject
+          subject_needed_code: CP26
+          subject_needed_name: MECANICA GENERAL I (P. 74)
+          needs: exam
+        - type: subject
+          subject_needed_code: CP3
+          subject_needed_name: MECANICA I
+          needs: exam
+        - type: subject
+          subject_needed_code: CP17
+          subject_needed_name: MECANICA I (TRANSICION)
+          needs: exam
+      - type: logical
+        logical_operator: or
+        operands:
+        - type: subject
+          subject_needed_code: '1021'
+          subject_needed_name: ALGEBRA LINEAL
+          needs: exam
+        - type: subject
+          subject_needed_code: SRN03
+          subject_needed_name: ALGEBRA LINEAL I
+          needs: exam
+        - type: subject
+          subject_needed_code: CM14
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: MAT33
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
+          subject_needed_code: M9
+          subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+          needs: exam
+        - type: subject
           subject_needed_code: 1030P
           subject_needed_name: CREDITOS NO ACUM GAL1
           needs: exam
         - type: subject
+          subject_needed_code: CP2
+          subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL
+          needs: exam
+        - type: subject
+          subject_needed_code: CP23
+          subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL (P. 74)
+          needs: exam
+        - type: subject
           subject_needed_code: '1030'
+          subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1
+          needs: exam
+        - type: subject
+          subject_needed_code: '1071'
           subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1
           needs: exam
         - type: subject
@@ -2437,81 +2873,17 @@
           subject_needed_code: GAL1P
           subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1 INTERACTIVA
           needs: exam
-      - type: logical
-        logical_operator: or
-        operands:
         - type: subject
-          subject_needed_code: 1152P
-          subject_needed_name: CREDITOS NO ACUM FISICA 2
+          subject_needed_code: AL
+          subject_needed_name: GEOMETRÍA Y ÁLGEBRA LINEAL
           needs: exam
         - type: subject
-          subject_needed_code: 1153P
-          subject_needed_name: CREDITOS NO ACUM FISICA 3
+          subject_needed_code: DMA03
+          subject_needed_name: GEOMETRÍA Y ÁLGEBRA LINEAL 1
           needs: exam
         - type: subject
-          subject_needed_code: '1121'
-          subject_needed_name: FISICA GENERAL 2
-          needs: course
-        - type: subject
-          subject_needed_code: '1152'
-          subject_needed_name: FISICA 2
-          needs: course
-        - type: subject
-          subject_needed_code: '1153'
-          subject_needed_name: FISICA 3
-          needs: course
-      - type: logical
-        logical_operator: or
-        operands:
-        - type: subject
-          subject_needed_code: 1120P
-          subject_needed_name: CREDITOS NO ACUM. FISICA GENERAL 1
-          needs: exam
-        - type: subject
-          subject_needed_code: 1151P
-          subject_needed_name: CREDITOS NO ACUM FISICA 1
-          needs: exam
-        - type: subject
-          subject_needed_code: '1120'
-          subject_needed_name: FISICA GENERAL 1
-          needs: exam
-        - type: subject
-          subject_needed_code: '1151'
-          subject_needed_name: FISICA 1
-          needs: exam
-      - type: logical
-        logical_operator: or
-        operands:
-        - type: subject
-          subject_needed_code: '1061'
-          subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
-          needs: exam
-        - type: subject
-          subject_needed_code: '1020'
-          subject_needed_name: CALCULO 1
-          needs: exam
-        - type: subject
-          subject_needed_code: '1052'
-          subject_needed_name: CALCULO 1 (ANUAL)
-          needs: exam
-        - type: subject
-          subject_needed_code: 1020P
-          subject_needed_name: CREDITOS NO ACUM CALCULO 1
-          needs: exam
-        - type: subject
-          subject_needed_code: 1061P
-          subject_needed_name: CREDITOS NO ACUM CDIV
-          needs: exam
-      - type: logical
-        logical_operator: or
-        operands:
-        - type: subject
-          subject_needed_code: '1062'
-          subject_needed_name: CALCULO DIF. E INTEGRAL EN VARIAS VARIABLES
-          needs: course
-        - type: subject
-          subject_needed_code: 1062P
-          subject_needed_name: CREDITOS NO ACUM CDIVV
+          subject_needed_code: RN407
+          subject_needed_name: MATEMATICA II
           needs: exam
     - type: subject
       needs: course
@@ -4153,32 +4525,6 @@
       logical_operator: or
       operands:
       - type: subject
-        subject_needed_code: '1061'
-        subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
-        needs: course
-      - type: subject
-        subject_needed_code: '1020'
-        subject_needed_name: CALCULO 1
-        needs: course
-      - type: subject
-        subject_needed_code: MI2P
-        subject_needed_name: CREDITOS NO ACUM MATEMATICA INICIAL
-        needs: exam
-      - type: subject
-        subject_needed_code: '01'
-        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-        needs: course
-      - type: subject
-        subject_needed_code: '101'
-        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
-        needs: course
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: logical
-      logical_operator: or
-      operands:
-      - type: subject
         subject_needed_code: CP1
         subject_needed_name: ANALISIS MATEMATICO I
         needs: exam
@@ -4215,6 +4561,14 @@
         subject_needed_name: CALCULO 1 (ANUAL)
         needs: exam
       - type: subject
+        subject_needed_code: DMA01
+        subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+        needs: exam
+      - type: subject
+        subject_needed_code: SRN02
+        subject_needed_name: CÁLCULO I
+        needs: exam
+      - type: subject
         subject_needed_code: CAL10
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
@@ -4228,6 +4582,10 @@
         needs: exam
       - type: subject
         subject_needed_code: MAT33
+        subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+        needs: exam
+      - type: subject
+        subject_needed_code: MA11
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
       - type: subject
@@ -4258,13 +4616,22 @@
         subject_needed_code: 1020R
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: subject
-      needs: course_enrollment
-      subject_needed_code: '01'
-      subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
+      - type: subject
+        subject_needed_code: 1061P
+        subject_needed_name: CREDITOS NO ACUM CDIV
+        needs: exam
+      - type: subject
+        subject_needed_code: RN404
+        subject_needed_name: MATEMATICA I
+        needs: exam
+      - type: subject
+        subject_needed_code: '01'
+        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
+        needs: exam
+      - type: subject
+        subject_needed_code: '101'
+        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
+        needs: exam
   subject_code: MI2
   is_exam: false
 - type: logical
@@ -4277,32 +4644,6 @@
       logical_operator: or
       operands:
       - type: subject
-        subject_needed_code: '1061'
-        subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
-        needs: course
-      - type: subject
-        subject_needed_code: '1020'
-        subject_needed_name: CALCULO 1
-        needs: course
-      - type: subject
-        subject_needed_code: MI2P
-        subject_needed_name: CREDITOS NO ACUM MATEMATICA INICIAL
-        needs: exam
-      - type: subject
-        subject_needed_code: '01'
-        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-        needs: course
-      - type: subject
-        subject_needed_code: '101'
-        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
-        needs: course
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: logical
-      logical_operator: or
-      operands:
-      - type: subject
         subject_needed_code: CP1
         subject_needed_name: ANALISIS MATEMATICO I
         needs: exam
@@ -4339,6 +4680,14 @@
         subject_needed_name: CALCULO 1 (ANUAL)
         needs: exam
       - type: subject
+        subject_needed_code: DMA01
+        subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+        needs: exam
+      - type: subject
+        subject_needed_code: SRN02
+        subject_needed_name: CÁLCULO I
+        needs: exam
+      - type: subject
         subject_needed_code: CAL10
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
@@ -4352,6 +4701,10 @@
         needs: exam
       - type: subject
         subject_needed_code: MAT33
+        subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+        needs: exam
+      - type: subject
+        subject_needed_code: MA11
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
       - type: subject
@@ -4382,12 +4735,21 @@
         subject_needed_code: 1020R
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: subject
-      needs: course_enrollment
-      subject_needed_code: '01'
-      subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
+      - type: subject
+        subject_needed_code: 1061P
+        subject_needed_name: CREDITOS NO ACUM CDIV
+        needs: exam
+      - type: subject
+        subject_needed_code: RN404
+        subject_needed_name: MATEMATICA I
+        needs: exam
+      - type: subject
+        subject_needed_code: '01'
+        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
+        needs: exam
+      - type: subject
+        subject_needed_code: '101'
+        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
+        needs: exam
   subject_code: MI2
   is_exam: true

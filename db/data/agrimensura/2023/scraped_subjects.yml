@@ -2,12 +2,12 @@
 '01':
   code: '01'
   name: MATEMÁTICA 01 (ANÁLISIS I)
-  has_exam: false
+  has_exam: true
   subject_groups: []
 '101':
   code: '101'
   name: MATEMÁTICA 101 (ANÁLISIS I)
-  has_exam: false
+  has_exam: true
   subject_groups: []
 '1020':
   code: '1020'
@@ -641,7 +641,7 @@ CIM28:
   subject_groups:
   - group: '00102'
     credits: 10
-  has_exam: false
+  has_exam: true
 CIVU:
   code: CIVU
   name: CICLO INTRODUC A LA VIDA UNIV.
@@ -671,6 +671,11 @@ COMP1:
 CP1:
   code: CP1
   name: ANALISIS MATEMATICO I
+  has_exam: true
+  subject_groups: []
+CP12:
+  code: CP12
+  name: TERMODINAMICA
   has_exam: true
   subject_groups: []
 CP13:
@@ -861,7 +866,7 @@ F1Y3:
 F30:
   code: F30
   name: CREDITOS ASIGNADOS POR REVALIDA
-  has_exam: false
+  has_exam: true
   subject_groups: []
 F7:
   code: F7
@@ -965,6 +970,11 @@ MA10:
   name: CREDITOS ASIGNADOS POR REVALIDA
   has_exam: true
   subject_groups: []
+MA11:
+  code: MA11
+  name: CREDITOS ASIGNADOS POR REVALIDA
+  has_exam: true
+  subject_groups: []
 MA16:
   code: MA16
   name: CREDITOS ASIGNADOS POR REVALIDA
@@ -1032,11 +1042,6 @@ MI2:
   - group: '00101'
     credits: 4
   has_exam: true
-MI2P:
-  code: MI2P
-  name: CREDITOS NO ACUM MATEMATICA INICIAL
-  has_exam: true
-  subject_groups: []
 R100:
   code: R100
   name: ANALISIS MATEMATICO I
