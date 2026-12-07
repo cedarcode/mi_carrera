@@ -2674,6 +2674,74 @@
   logical_operator: and
   operands:
   - type: logical
+    logical_operator: not
+    operands:
+    - type: logical
+      logical_operator: or
+      operands:
+      - type: subject
+        subject_needed_code: 1321P
+        subject_needed_name: CREDITOS NO ACUM PROGRAMACION 2
+        needs: exam
+      - type: subject
+        subject_needed_code: '1321'
+        subject_needed_name: PROGRAMACION 2
+        needs: exam
+  - type: logical
+    logical_operator: or
+    operands:
+    - type: subject
+      subject_needed_code: 1375P
+      subject_needed_name: CRÉDITOS NO ACUM CON PROGRAMACION IMPERATIVA
+      needs: exam
+    - type: subject
+      subject_needed_code: TTR6
+      subject_needed_name: PROGRAMACION I
+      needs: exam
+    - type: subject
+      subject_needed_code: '1375'
+      subject_needed_name: PROGRAMACION IMPERATIVA
+      needs: course
+  subject_code: '1376'
+  is_exam: false
+- type: logical
+  logical_operator: and
+  operands:
+  - type: logical
+    logical_operator: not
+    operands:
+    - type: logical
+      logical_operator: or
+      operands:
+      - type: subject
+        subject_needed_code: 1321P
+        subject_needed_name: CREDITOS NO ACUM PROGRAMACION 2
+        needs: exam
+      - type: subject
+        subject_needed_code: '1321'
+        subject_needed_name: PROGRAMACION 2
+        needs: exam
+  - type: logical
+    logical_operator: or
+    operands:
+    - type: subject
+      subject_needed_code: 1375P
+      subject_needed_name: CRÉDITOS NO ACUM CON PROGRAMACION IMPERATIVA
+      needs: exam
+    - type: subject
+      subject_needed_code: TTR6
+      subject_needed_name: PROGRAMACION I
+      needs: exam
+    - type: subject
+      subject_needed_code: '1375'
+      subject_needed_name: PROGRAMACION IMPERATIVA
+      needs: exam
+  subject_code: '1376'
+  is_exam: true
+- type: logical
+  logical_operator: and
+  operands:
+  - type: logical
     logical_operator: or
     operands:
     - type: subject
@@ -2824,6 +2892,52 @@
       subject_needed_name: MATEMATICA DISCRETA 1
       needs: exam
   subject_code: '2044'
+  is_exam: true
+- type: logical
+  logical_operator: and
+  operands:
+  - type: logical
+    logical_operator: not
+    operands:
+    - type: logical
+      logical_operator: or
+      operands:
+      - type: subject
+        subject_needed_code: 1027P
+        subject_needed_name: CREDITOS NO ACUM. CON LOGICA
+        needs: exam
+      - type: subject
+        subject_needed_code: '1027'
+        subject_needed_name: LOGICA
+        needs: exam
+  - type: subject
+    needs: course
+    subject_needed_code: '2046'
+    subject_needed_name: HERRAMIENTAS DE MODELIZACIÓN Y ANÁLISIS
+  subject_code: '2048'
+  is_exam: false
+- type: logical
+  logical_operator: and
+  operands:
+  - type: logical
+    logical_operator: not
+    operands:
+    - type: logical
+      logical_operator: or
+      operands:
+      - type: subject
+        subject_needed_code: 1027P
+        subject_needed_name: CREDITOS NO ACUM. CON LOGICA
+        needs: exam
+      - type: subject
+        subject_needed_code: '1027'
+        subject_needed_name: LOGICA
+        needs: exam
+  - type: subject
+    needs: exam
+    subject_needed_code: '2046'
+    subject_needed_name: HERRAMIENTAS DE MODELIZACIÓN Y ANÁLISIS
+  subject_code: '2048'
   is_exam: true
 - type: logical
   logical_operator: and
@@ -2982,6 +3096,14 @@
         subject_needed_name: CALCULO 1 (ANUAL)
         needs: exam
       - type: subject
+        subject_needed_code: DMA01
+        subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+        needs: exam
+      - type: subject
+        subject_needed_code: SRN02
+        subject_needed_name: CÁLCULO I
+        needs: exam
+      - type: subject
         subject_needed_code: CAL10
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
@@ -3034,6 +3156,10 @@
         subject_needed_name: CREDITOS NO ACUM CDIV
         needs: exam
       - type: subject
+        subject_needed_code: RN404
+        subject_needed_name: MATEMATICA I
+        needs: exam
+      - type: subject
         subject_needed_code: '01'
         subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
         needs: exam
@@ -3041,39 +3167,6 @@
         subject_needed_code: '101'
         subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
         needs: exam
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: logical
-      logical_operator: or
-      operands:
-      - type: subject
-        subject_needed_code: '1061'
-        subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
-        needs: course
-      - type: subject
-        subject_needed_code: '1020'
-        subject_needed_name: CALCULO 1
-        needs: course
-      - type: subject
-        subject_needed_code: MI2P
-        subject_needed_name: CREDITOS NO ACUM MATEMATICA INICIAL
-        needs: exam
-      - type: subject
-        subject_needed_code: '01'
-        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-        needs: course
-      - type: subject
-        subject_needed_code: '101'
-        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
-        needs: course
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: subject
-      needs: course_enrollment
-      subject_needed_code: '01'
-      subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
   subject_code: MI2
   is_exam: false
 - type: logical
@@ -3122,6 +3215,14 @@
         subject_needed_name: CALCULO 1 (ANUAL)
         needs: exam
       - type: subject
+        subject_needed_code: DMA01
+        subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+        needs: exam
+      - type: subject
+        subject_needed_code: SRN02
+        subject_needed_name: CÁLCULO I
+        needs: exam
+      - type: subject
         subject_needed_code: CAL10
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
@@ -3174,6 +3275,10 @@
         subject_needed_name: CREDITOS NO ACUM CDIV
         needs: exam
       - type: subject
+        subject_needed_code: RN404
+        subject_needed_name: MATEMATICA I
+        needs: exam
+      - type: subject
         subject_needed_code: '01'
         subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
         needs: exam
@@ -3181,39 +3286,6 @@
         subject_needed_code: '101'
         subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
         needs: exam
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: logical
-      logical_operator: or
-      operands:
-      - type: subject
-        subject_needed_code: '1061'
-        subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
-        needs: course
-      - type: subject
-        subject_needed_code: '1020'
-        subject_needed_name: CALCULO 1
-        needs: course
-      - type: subject
-        subject_needed_code: MI2P
-        subject_needed_name: CREDITOS NO ACUM MATEMATICA INICIAL
-        needs: exam
-      - type: subject
-        subject_needed_code: '01'
-        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-        needs: course
-      - type: subject
-        subject_needed_code: '101'
-        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
-        needs: course
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: subject
-      needs: course_enrollment
-      subject_needed_code: '01'
-      subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
   subject_code: MI2
   is_exam: true
 - type: logical
