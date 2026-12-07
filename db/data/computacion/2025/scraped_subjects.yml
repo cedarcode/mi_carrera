@@ -81,6 +81,16 @@
   name: CREDITOS NO ACUM PROBABILIDAD Y ESTADISTICA
   has_exam: true
   subject_groups: []
+'1027':
+  code: '1027'
+  name: LOGICA
+  has_exam: true
+  subject_groups: []
+1027P:
+  code: 1027P
+  name: CREDITOS NO ACUM. CON LOGICA
+  has_exam: true
+  subject_groups: []
 '1028':
   code: '1028'
   name: ECUACIONES DIFERENCIALES
@@ -274,6 +284,16 @@
   name: PROGRAMACION 1
   has_exam: true
   subject_groups: []
+'1321':
+  code: '1321'
+  name: PROGRAMACION 2
+  has_exam: true
+  subject_groups: []
+1321P:
+  code: 1321P
+  name: CREDITOS NO ACUM PROGRAMACION 2
+  has_exam: true
+  subject_groups: []
 '1322':
   code: '1322'
   name: PROGRAMACION 1
@@ -292,6 +312,18 @@
 '1375':
   code: '1375'
   name: PROGRAMACION IMPERATIVA
+  subject_groups:
+  - group: I.II
+    credits: 10
+  has_exam: true
+1375P:
+  code: 1375P
+  name: CRÉDITOS NO ACUM CON PROGRAMACION IMPERATIVA
+  has_exam: true
+  subject_groups: []
+'1376':
+  code: '1376'
+  name: ESTRUCTURAS DE DATOS Y ALGORITMOS
   subject_groups:
   - group: I.II
     credits: 10
@@ -353,7 +385,14 @@
   subject_groups:
   - group: I.II
     credits: 6
-  has_exam: false
+  has_exam: true
+'2048':
+  code: '2048'
+  name: LOGICA DE PRIMER ORDEN
+  subject_groups:
+  - group: I.II
+    credits: 6
+  has_exam: true
 AL:
   code: AL
   name: GEOMETRÍA Y ÁLGEBRA LINEAL
@@ -713,26 +752,27 @@ MI2:
   - group: I.I
     credits: 4
   has_exam: true
-MI2P:
-  code: MI2P
-  name: CREDITOS NO ACUM MATEMATICA INICIAL
-  has_exam: true
-  subject_groups: []
 RN115:
   code: RN115
   name: ESTADÍSTICA I 2022
+  subject_groups:
+  - group: I.I
+    credits: 10
   has_exam: true
-  subject_groups: []
 RN404:
   code: RN404
   name: MATEMATICA I
+  subject_groups:
+  - group: I.I
+    credits: 11
   has_exam: true
-  subject_groups: []
 RN407:
   code: RN407
   name: MATEMATICA II
+  subject_groups:
+  - group: I.I
+    credits: 12
   has_exam: true
-  subject_groups: []
 SRN02:
   code: SRN02
   name: CÁLCULO I
@@ -800,4 +840,4 @@ TTR6:
   subject_groups:
   - group: I.II
     credits: 10
-  has_exam: false
+  has_exam: true
