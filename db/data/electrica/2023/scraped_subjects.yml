@@ -21,7 +21,7 @@
   subject_groups: []
 '102':
   code: '102'
-  name: QUÍMICA GENERAL I
+  name: QUÍMICA GENERAL I (HASTA 2026)
   subject_groups:
   - group: '013'
     credits: 7
@@ -2798,11 +2798,6 @@ MI2:
   - group: '011'
     credits: 4
   has_exam: true
-MI2P:
-  code: MI2P
-  name: CREDITOS NO ACUM MATEMATICA INICIAL
-  has_exam: true
-  subject_groups: []
 O2525:
   code: O2525
   name: COMUNICACIÓN E INTELIGENCIA ARTIFICIAL(PPP)
