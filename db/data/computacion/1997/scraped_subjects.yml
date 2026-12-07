@@ -1031,6 +1031,18 @@
   - group: '4580'
     credits: 10
   has_exam: true
+1375P:
+  code: 1375P
+  name: CRÉDITOS NO ACUM CON PROGRAMACION IMPERATIVA
+  has_exam: true
+  subject_groups: []
+'1376':
+  code: '1376'
+  name: ESTRUCTURAS DE DATOS Y ALGORITMOS
+  subject_groups:
+  - group: '4580'
+    credits: 10
+  has_exam: true
 '1403':
   code: '1403'
   name: INT. A LA ARQUITECTURA DE COMPUTADORES
@@ -2584,6 +2596,13 @@
   - group: '4647'
     credits: 8
   has_exam: false
+'2048':
+  code: '2048'
+  name: LOGICA DE PRIMER ORDEN
+  subject_groups:
+  - group: '4083'
+    credits: 6
+  has_exam: true
 '2075':
   code: '2075'
   name: EMPRESAS Y EMPRENDIMIENTOS
@@ -4659,11 +4678,6 @@ MI2:
   - group: '4083'
     credits: 4
   has_exam: true
-MI2P:
-  code: MI2P
-  name: CREDITOS NO ACUM MATEMATICA INICIAL
-  has_exam: true
-  subject_groups: []
 MOP1:
   code: MOP1
   name: CREDITOS ASIGNADOS POR REVALIDA
