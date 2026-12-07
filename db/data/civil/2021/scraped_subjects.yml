@@ -4138,11 +4138,6 @@ MI2:
   - group: '4886'
     credits: 4
   has_exam: true
-MI2P:
-  code: MI2P
-  name: CREDITOS NO ACUM MATEMATICA INICIAL
-  has_exam: true
-  subject_groups: []
 MM3:
   code: MM3
   name: CREDITOS ASIGNADOS POR REVALIDA
