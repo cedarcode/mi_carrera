@@ -17,7 +17,7 @@ gem "omniauth-rails_csrf_protection", '~> 2.0'
 gem 'pdf-reader'
 gem 'pg', '~> 1.7'
 gem 'propshaft', '~> 1.3'
-gem 'puma', '~> 8.1'
+gem 'puma', '~> 8.2'
 gem 'stimulus-rails', '~> 1.3'
 gem 'tailwindcss-rails', '~> 4.7'
 gem 'turbo-rails', '~> 2.0'
@@ -46,7 +46,7 @@ end
 
 group :test do
   gem 'capybara', '~> 3.40'
-  gem 'selenium-webdriver', '~> 4.54'
+  gem 'selenium-webdriver', '~> 4.55'
   gem 'shoulda-matchers', '~> 8.0'
   # TODO: unpin this once https://github.com/joshmfrankel/simplecov-check-action/issues/37 is fixed
   gem 'simplecov', '< 1', require: false
