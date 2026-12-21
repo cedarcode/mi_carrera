@@ -934,6 +934,13 @@
   - type: logical
     logical_operator: not
     operands:
+    - type: subject
+      needs: course_enrollment
+      subject_needed_code: MI2
+      subject_needed_name: MATEMATICA INICIAL
+  - type: logical
+    logical_operator: not
+    operands:
     - type: logical
       logical_operator: or
       operands:
@@ -1022,6 +1029,10 @@
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
       - type: subject
+        subject_needed_code: M14
+        subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+        needs: exam
+      - type: subject
         subject_needed_code: 1020R
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
@@ -1045,8 +1056,8 @@
       operands:
       - type: subject
         needs: course_enrollment
-        subject_needed_code: MI2
-        subject_needed_name: MATEMATICA INICIAL
+        subject_needed_code: '001'
+        subject_needed_name: CONTROL 1
     - type: subject
       needs: all
       subject_needed_code: MI2
@@ -1155,6 +1166,10 @@
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: all
       - type: subject
+        subject_needed_code: 1020P
+        subject_needed_name: CREDITOS NO ACUM CALCULO 1
+        needs: all
+      - type: subject
         subject_needed_code: 1061P
         subject_needed_name: CREDITOS NO ACUM CDIV
         needs: all
@@ -1163,17 +1178,17 @@
         subject_needed_name: MATEMATICA I
         needs: all
   - type: logical
-    logical_operator: not
+    logical_operator: or
     operands:
+    - type: logical
+      logical_operator: not
+      operands:
+      - type: subject
+        needs: course_enrollment
+        subject_needed_code: '001'
+        subject_needed_name: CONTROL 1
     - type: subject
-      needs: course_enrollment
-      subject_needed_code: MI2
-      subject_needed_name: MATEMATICA INICIAL
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: subject
-      needs: exam_enrollment
+      needs: all
       subject_needed_code: MI2
       subject_needed_name: MATEMATICA INICIAL
   subject_code: '1061'
@@ -3703,31 +3718,41 @@
   subject_code: '1228'
   is_exam: true
 - type: logical
-  logical_operator: not
+  logical_operator: and
   operands:
   - type: logical
-    logical_operator: or
+    logical_operator: not
+    operands:
+    - type: logical
+      logical_operator: or
+      operands:
+      - type: subject
+        subject_needed_code: 1220R
+        subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+        needs: exam
+      - type: subject
+        subject_needed_code: 1220P
+        subject_needed_name: CREDITOS NO ACUM TALLER DE DISEÑO, COM. Y REP. GRAFICA
+        needs: course
+      - type: subject
+        subject_needed_code: CP308
+        subject_needed_name: MODULO:EXPRESION GRAFICA
+        needs: course
+      - type: subject
+        subject_needed_code: '1220'
+        subject_needed_name: TALLER DE DISEÑO, COM. Y REPRES. GRAFICA
+        needs: course
+      - type: subject
+        subject_needed_code: CP55
+        subject_needed_name: TALLER LABORATORIO I (MODULO DE DIBUJO)
+        needs: course
+  - type: logical
+    logical_operator: not
     operands:
     - type: subject
-      subject_needed_code: 1220R
-      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
-      needs: exam
-    - type: subject
-      subject_needed_code: 1220P
-      subject_needed_name: CREDITOS NO ACUM TALLER DE DISEÑO, COM. Y REP. GRAFICA
-      needs: course
-    - type: subject
-      subject_needed_code: CP308
-      subject_needed_name: MODULO:EXPRESION GRAFICA
-      needs: course
-    - type: subject
-      subject_needed_code: '1220'
-      subject_needed_name: TALLER DE DISEÑO, COM. Y REPRES. GRAFICA
-      needs: course
-    - type: subject
-      subject_needed_code: CP55
-      subject_needed_name: TALLER LABORATORIO I (MODULO DE DIBUJO)
-      needs: course
+      needs: course_enrollment
+      subject_needed_code: '002'
+      subject_needed_name: CONTROL 2
   subject_code: '1266'
   is_exam: false
 - type: logical
@@ -3745,6 +3770,15 @@
     subject_needed_code: '1266'
     subject_needed_name: TALLER DE REPRESENTACION Y COMUNICACION GRAFICA_MODULO A
   subject_code: '1269'
+  is_exam: false
+- type: logical
+  logical_operator: and
+  operands:
+  - type: subject
+    needs: course_enrollment
+    subject_needed_code: '002'
+    subject_needed_name: CONTROL 2
+  subject_code: '1275'
   is_exam: false
 - type: logical
   logical_operator: not
