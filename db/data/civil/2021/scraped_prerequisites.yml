@@ -561,6 +561,13 @@
       needs: course_enrollment
       subject_needed_code: GAL1P
       subject_needed_name: GEOMETRIA Y ALGEBRA LINEAL 1 INTERACTIVA
+  - type: logical
+    logical_operator: not
+    operands:
+    - type: subject
+      needs: course_enrollment
+      subject_needed_code: '002'
+      subject_needed_name: CONTROL 2
   subject_code: '1030'
   is_exam: false
 - type: logical
@@ -1146,9 +1153,9 @@
     logical_operator: not
     operands:
     - type: subject
-      needs: all
-      subject_needed_code: 1061P
-      subject_needed_name: CREDITOS NO ACUM CDIV
+      needs: course_enrollment
+      subject_needed_code: MI2
+      subject_needed_name: MATEMATICA INICIAL
   - type: logical
     logical_operator: not
     operands:
@@ -1216,10 +1223,6 @@
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
       - type: subject
-        subject_needed_code: MA11
-        subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
-        needs: exam
-      - type: subject
         subject_needed_code: MA25
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
@@ -1244,12 +1247,20 @@
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
       - type: subject
+        subject_needed_code: M14
+        subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+        needs: exam
+      - type: subject
         subject_needed_code: 1020R
         subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
         needs: exam
       - type: subject
         subject_needed_code: 1020P
         subject_needed_name: CREDITOS NO ACUM CALCULO 1
+        needs: exam
+      - type: subject
+        subject_needed_code: 1061P
+        subject_needed_name: CREDITOS NO ACUM CDIV
         needs: exam
       - type: subject
         subject_needed_code: RN404
@@ -1263,8 +1274,8 @@
       operands:
       - type: subject
         needs: course_enrollment
-        subject_needed_code: MI2
-        subject_needed_name: MATEMATICA INICIAL
+        subject_needed_code: '001'
+        subject_needed_name: CONTROL 1
     - type: subject
       needs: all
       subject_needed_code: MI2
@@ -1274,13 +1285,6 @@
 - type: logical
   logical_operator: and
   operands:
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: subject
-      needs: course_enrollment
-      subject_needed_code: MI2
-      subject_needed_name: MATEMATICA INICIAL
   - type: logical
     logical_operator: not
     operands:
@@ -1392,10 +1396,17 @@
         subject_needed_name: MATEMATICA I
         needs: all
   - type: logical
-    logical_operator: not
+    logical_operator: or
     operands:
+    - type: logical
+      logical_operator: not
+      operands:
+      - type: subject
+        needs: course_enrollment
+        subject_needed_code: '001'
+        subject_needed_name: CONTROL 1
     - type: subject
-      needs: exam_enrollment
+      needs: all
       subject_needed_code: MI2
       subject_needed_name: MATEMATICA INICIAL
   subject_code: '1061'
@@ -5494,31 +5505,41 @@
   subject_code: '1227'
   is_exam: true
 - type: logical
-  logical_operator: not
+  logical_operator: and
   operands:
   - type: logical
-    logical_operator: or
+    logical_operator: not
+    operands:
+    - type: logical
+      logical_operator: or
+      operands:
+      - type: subject
+        subject_needed_code: 1220R
+        subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
+        needs: exam
+      - type: subject
+        subject_needed_code: 1220P
+        subject_needed_name: CREDITOS NO ACUM TALLER DE DISEÑO, COM. Y REP. GRAFICA
+        needs: course
+      - type: subject
+        subject_needed_code: CP308
+        subject_needed_name: MODULO:EXPRESION GRAFICA
+        needs: course
+      - type: subject
+        subject_needed_code: '1220'
+        subject_needed_name: TALLER DE DISEÑO, COM. Y REPRES. GRAFICA
+        needs: course
+      - type: subject
+        subject_needed_code: CP55
+        subject_needed_name: TALLER LABORATORIO I (MODULO DE DIBUJO)
+        needs: course
+  - type: logical
+    logical_operator: not
     operands:
     - type: subject
-      subject_needed_code: 1220R
-      subject_needed_name: CREDITOS ASIGNADOS POR REVALIDA
-      needs: exam
-    - type: subject
-      subject_needed_code: 1220P
-      subject_needed_name: CREDITOS NO ACUM TALLER DE DISEÑO, COM. Y REP. GRAFICA
-      needs: course
-    - type: subject
-      subject_needed_code: CP308
-      subject_needed_name: MODULO:EXPRESION GRAFICA
-      needs: course
-    - type: subject
-      subject_needed_code: '1220'
-      subject_needed_name: TALLER DE DISEÑO, COM. Y REPRES. GRAFICA
-      needs: course
-    - type: subject
-      subject_needed_code: CP55
-      subject_needed_name: TALLER LABORATORIO I (MODULO DE DIBUJO)
-      needs: course
+      needs: course_enrollment
+      subject_needed_code: '002'
+      subject_needed_name: CONTROL 2
   subject_code: '1266'
   is_exam: false
 - type: logical
@@ -5555,6 +5576,15 @@
     subject_needed_name: TALLER REPR. Y COM. GRAFICA - MODULO_CIVIL
   subject_code: '1267'
   is_exam: true
+- type: logical
+  logical_operator: and
+  operands:
+  - type: subject
+    needs: course_enrollment
+    subject_needed_code: '002'
+    subject_needed_name: CONTROL 2
+  subject_code: '1275'
+  is_exam: false
 - type: logical
   logical_operator: and
   operands:
@@ -10437,6 +10467,21 @@
     logical_operator: or
     operands:
     - type: subject
+      subject_needed_code: '1805'
+      subject_needed_name: ELEMENTOS DE MECANICA DE LOS FLUIDOS
+      needs: exam
+    - type: subject
+      subject_needed_code: CP34
+      subject_needed_name: MECANICA DE LOS FLUIDOS
+      needs: exam
+    - type: subject
+      subject_needed_code: CP35
+      subject_needed_name: MECANICA DE LOS FLUIDOS E HIDRAULICA(74)
+      needs: exam
+  - type: logical
+    logical_operator: or
+    operands:
+    - type: subject
       subject_needed_code: '1854'
       subject_needed_name: CALIDAD DE AGUAS
       needs: exam
@@ -10453,6 +10498,10 @@
       subject_needed_name: FUNDAMENTOS DE INGENIERIA AMBIENTAL
       needs: exam
     - type: subject
+      subject_needed_code: 1854B
+      subject_needed_name: FUNDAMENTOS DE INGENIERIA Y SALUD AMBIENTAL
+      needs: exam
+    - type: subject
       subject_needed_code: '2259'
       subject_needed_name: FUNDAMENTOS DE INGENIERIA Y SALUD AMBIENTAL
       needs: exam
@@ -10460,16 +10509,16 @@
     logical_operator: or
     operands:
     - type: subject
-      subject_needed_code: '1805'
-      subject_needed_name: ELEMENTOS DE MECANICA DE LOS FLUIDOS
+      subject_needed_code: '1837'
+      subject_needed_name: COMPLEMENTOS DE HIDRAULICA APLICADA
       needs: exam
     - type: subject
-      subject_needed_code: CP34
-      subject_needed_name: MECANICA DE LOS FLUIDOS
+      subject_needed_code: '1808'
+      subject_needed_name: HIDRAULICA DE CONDUCCION A SUPERF LIBRE
       needs: exam
     - type: subject
-      subject_needed_code: CP35
-      subject_needed_name: MECANICA DE LOS FLUIDOS E HIDRAULICA(74)
+      subject_needed_code: '1833'
+      subject_needed_name: HIDROLOGIA E HIDRAULICA APLICADAS
       needs: exam
   - type: logical
     logical_operator: or
@@ -10485,21 +10534,6 @@
     - type: subject
       subject_needed_code: '1819'
       subject_needed_name: HIDROLOGIA APLICADA
-      needs: exam
-    - type: subject
-      subject_needed_code: '1833'
-      subject_needed_name: HIDROLOGIA E HIDRAULICA APLICADAS
-      needs: exam
-  - type: logical
-    logical_operator: or
-    operands:
-    - type: subject
-      subject_needed_code: '1837'
-      subject_needed_name: COMPLEMENTOS DE HIDRAULICA APLICADA
-      needs: exam
-    - type: subject
-      subject_needed_code: '1808'
-      subject_needed_name: HIDRAULICA DE CONDUCCION A SUPERF LIBRE
       needs: exam
     - type: subject
       subject_needed_code: '1833'
@@ -14974,39 +15008,6 @@
   - type: logical
     logical_operator: not
     operands:
-    - type: subject
-      needs: course_enrollment
-      subject_needed_code: '01'
-      subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: logical
-      logical_operator: or
-      operands:
-      - type: subject
-        subject_needed_code: '1061'
-        subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
-        needs: course
-      - type: subject
-        subject_needed_code: '1020'
-        subject_needed_name: CALCULO 1
-        needs: course
-      - type: subject
-        subject_needed_code: MI2P
-        subject_needed_name: CREDITOS NO ACUM MATEMATICA INICIAL
-        needs: exam
-      - type: subject
-        subject_needed_code: '01'
-        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-        needs: course
-      - type: subject
-        subject_needed_code: '101'
-        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
-        needs: course
-  - type: logical
-    logical_operator: not
-    operands:
     - type: logical
       logical_operator: or
       operands:
@@ -15045,6 +15046,14 @@
       - type: subject
         subject_needed_code: '1052'
         subject_needed_name: CALCULO 1 (ANUAL)
+        needs: exam
+      - type: subject
+        subject_needed_code: DMA01
+        subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+        needs: exam
+      - type: subject
+        subject_needed_code: SRN02
+        subject_needed_name: CÁLCULO I
         needs: exam
       - type: subject
         subject_needed_code: CAL10
@@ -15097,6 +15106,10 @@
       - type: subject
         subject_needed_code: 1061P
         subject_needed_name: CREDITOS NO ACUM CDIV
+        needs: exam
+      - type: subject
+        subject_needed_code: RN404
+        subject_needed_name: MATEMATICA I
         needs: exam
       - type: subject
         subject_needed_code: '01'
@@ -15114,39 +15127,6 @@
   - type: logical
     logical_operator: not
     operands:
-    - type: subject
-      needs: course_enrollment
-      subject_needed_code: '01'
-      subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-  - type: logical
-    logical_operator: not
-    operands:
-    - type: logical
-      logical_operator: or
-      operands:
-      - type: subject
-        subject_needed_code: '1061'
-        subject_needed_name: CALCULO DIF. E INTEGRAL EN UNA VARIABLE
-        needs: course
-      - type: subject
-        subject_needed_code: '1020'
-        subject_needed_name: CALCULO 1
-        needs: course
-      - type: subject
-        subject_needed_code: MI2P
-        subject_needed_name: CREDITOS NO ACUM MATEMATICA INICIAL
-        needs: exam
-      - type: subject
-        subject_needed_code: '01'
-        subject_needed_name: MATEMÁTICA 01 (ANÁLISIS I)
-        needs: course
-      - type: subject
-        subject_needed_code: '101'
-        subject_needed_name: MATEMÁTICA 101 (ANÁLISIS I)
-        needs: course
-  - type: logical
-    logical_operator: not
-    operands:
     - type: logical
       logical_operator: or
       operands:
@@ -15185,6 +15165,14 @@
       - type: subject
         subject_needed_code: '1052'
         subject_needed_name: CALCULO 1 (ANUAL)
+        needs: exam
+      - type: subject
+        subject_needed_code: DMA01
+        subject_needed_name: CÁLCULO DIFERENCIAL E INTEGRAL EN UNA VARIABLE
+        needs: exam
+      - type: subject
+        subject_needed_code: SRN02
+        subject_needed_name: CÁLCULO I
         needs: exam
       - type: subject
         subject_needed_code: CAL10
@@ -15237,6 +15225,10 @@
       - type: subject
         subject_needed_code: 1061P
         subject_needed_name: CREDITOS NO ACUM CDIV
+        needs: exam
+      - type: subject
+        subject_needed_code: RN404
+        subject_needed_name: MATEMATICA I
         needs: exam
       - type: subject
         subject_needed_code: '01'
