@@ -1,4 +1,9 @@
 ---
+'001':
+  code: '001'
+  name: CONTROL 1
+  has_exam: false
+  subject_groups: []
 '002':
   code: '002'
   name: CONTROL 2
