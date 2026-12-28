@@ -2561,7 +2561,7 @@
   has_exam: true
 '2042':
   code: '2042'
-  name: OPTIMIZACIÓN COMBINATORIA CON METAHEURÍSTICAS
+  name: OPTIMIZACION COMBINATORIA CON METAHEURISTICAS
   subject_groups:
   - group: '4580'
     credits: 2
