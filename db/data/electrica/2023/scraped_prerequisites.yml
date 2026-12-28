@@ -7949,23 +7949,33 @@
   subject_code: '1556'
   is_exam: false
 - type: logical
-  logical_operator: not
+  logical_operator: and
   operands:
   - type: logical
-    logical_operator: or
+    logical_operator: not
+    operands:
+    - type: logical
+      logical_operator: or
+      operands:
+      - type: subject
+        subject_needed_code: CP120
+        subject_needed_name: QUIMICA
+        needs: all
+      - type: subject
+        subject_needed_code: CP119
+        subject_needed_name: QUIMICA TECNICA
+        needs: all
+      - type: subject
+        subject_needed_code: '102'
+        subject_needed_name: QUÍMICA GENERAL I (HASTA 2026)
+        needs: all
+  - type: logical
+    logical_operator: not
     operands:
     - type: subject
-      subject_needed_code: CP120
-      subject_needed_name: QUIMICA
-      needs: all
-    - type: subject
-      subject_needed_code: CP119
-      subject_needed_name: QUIMICA TECNICA
-      needs: all
-    - type: subject
-      subject_needed_code: '102'
-      subject_needed_name: QUÍMICA GENERAL I (HASTA 2026)
-      needs: all
+      needs: course_enrollment
+      subject_needed_code: '002'
+      subject_needed_name: CONTROL 2
   subject_code: '1620'
   is_exam: false
 - type: logical
