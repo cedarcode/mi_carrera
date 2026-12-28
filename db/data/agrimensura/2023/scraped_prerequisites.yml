@@ -4400,6 +4400,24 @@
 - type: logical
   logical_operator: and
   operands:
+  - type: subject
+    needs: course
+    subject_needed_code: '1359'
+    subject_needed_name: TALLER DE DATOS ESPAC.Y SIST.DE INF.GEO.
+  subject_code: '1896'
+  is_exam: false
+- type: logical
+  logical_operator: and
+  operands:
+  - type: subject
+    needs: course
+    subject_needed_code: '1896'
+    subject_needed_name: SISTEMAS DE INFORMACION GEOGRAFICA AVANZADA
+  subject_code: '1896'
+  is_exam: true
+- type: logical
+  logical_operator: and
+  operands:
   - type: logical
     logical_operator: or
     operands:

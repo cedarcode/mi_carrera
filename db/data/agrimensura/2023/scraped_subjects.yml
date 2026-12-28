@@ -524,6 +524,13 @@
   - group: '00105'
     credits: 8
   has_exam: true
+'1896':
+  code: '1896'
+  name: SISTEMAS DE INFORMACION GEOGRAFICA AVANZADA
+  subject_groups:
+  - group: '00204'
+    credits: 10
+  has_exam: true
 '1900':
   code: '1900'
   name: TOPOGRAFIA ALTIMETRICA
