@@ -5577,6 +5577,15 @@
   subject_code: '1267'
   is_exam: true
 - type: logical
+  logical_operator: not
+  operands:
+  - type: subject
+    needs: course_enrollment
+    subject_needed_code: '002'
+    subject_needed_name: CONTROL 2
+  subject_code: '1274'
+  is_exam: false
+- type: logical
   logical_operator: and
   operands:
   - type: subject
@@ -6350,6 +6359,13 @@
         subject_needed_code: CP119
         subject_needed_name: QUIMICA TECNICA
         needs: all
+  - type: logical
+    logical_operator: not
+    operands:
+    - type: subject
+      needs: course_enrollment
+      subject_needed_code: '002'
+      subject_needed_name: CONTROL 2
   subject_code: '1620'
   is_exam: false
 - type: logical
