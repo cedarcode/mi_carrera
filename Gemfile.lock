@@ -1,7 +1,7 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    Ascii85 (2.0.1)
+    Ascii85 (3.0.0)
     action_text-trix (2.1.18)
       railties
     actioncable (8.1.4.1)
@@ -78,14 +78,14 @@ GEM
       uri (>= 0.13.1)
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
-    afm (1.0.0)
+    afm (1.0.1)
     android_key_attestation (0.3.0)
     annotaterb (4.26.0)
       activerecord (>= 6.0.0)
       activesupport (>= 6.0.0)
     anonymous_loader (0.1.3)
       version_gem (~> 1.1, >= 1.1.14)
-    appsignal (5.0.8)
+    appsignal (5.0.9)
       logger
       rack (>= 2.0.0)
     ast (2.4.3)
@@ -97,7 +97,7 @@ GEM
     bigdecimal (3.3.1)
     bindata (2.5.1)
     bindex (0.8.1)
-    bootsnap (1.27.0)
+    bootsnap (1.27.1)
       msgpack (~> 1.5)
     brakeman (8.1.1)
       racc
@@ -121,7 +121,7 @@ GEM
     cose (1.4.0)
       cbor (~> 0.6.2.2)
       openssl-signature_algorithm (~> 1.0)
-    crass (1.0.9)
+    crass (1.0.10)
     css_parser (3.4.0)
       addressable
       base64
@@ -139,9 +139,9 @@ GEM
     diff-lcs (1.6.2)
     docile (1.4.1)
     dotenv (3.2.0)
-    drb (2.2.3)
+    drb (2.3.2)
     ed25519 (1.4.0)
-    erb (6.0.7)
+    erb (6.1.0)
     erubi (1.13.1)
     factory_bot (6.5.5)
       activesupport (>= 6.1.0)
@@ -156,7 +156,7 @@ GEM
       net-http (~> 0.5)
     globalid (1.4.0)
       activesupport (>= 6.1)
-    hashery (2.1.2)
+    hashery (2.2.2)
     hashie (6.1.0)
       logger
     htmlbeautifier (1.4.3)
@@ -166,7 +166,7 @@ GEM
       actionpack (>= 6.0.0)
       activesupport (>= 6.0.0)
       railties (>= 6.0.0)
-    io-console (0.9.5)
+    io-console (0.9.6)
     irb (1.19.0)
       pp (>= 0.6.0)
       prism (>= 1.3.0)
@@ -175,14 +175,16 @@ GEM
     json (2.21.2)
     jwt (3.4.0)
       base64
-    kamal (2.12.0)
+    kamal (2.13.0)
       activesupport (>= 7.0)
       base64 (~> 0.2)
       bcrypt_pbkdf (~> 1.0)
       concurrent-ruby (~> 1.2)
       dotenv (~> 3.1)
       ed25519 (~> 1.4)
-      net-ssh (~> 7.3)
+      net-scp (>= 4.1, < 5.0)
+      net-sftp (>= 4.0, < 5.0)
+      net-ssh (>= 7.3, < 9.0)
       sshkit (>= 1.23.0, < 2.0)
       thor (~> 1.3)
       zeitwerk (>= 2.6.18, < 3.0)
@@ -234,15 +236,17 @@ GEM
       net-protocol
     net-protocol (0.3.0)
       timeout
-    net-scp (4.1.0)
-      net-ssh (>= 2.6.5, < 8.0.0)
-    net-sftp (4.0.0)
-      net-ssh (>= 5.0.0, < 8.0.0)
+    net-scp (4.2.2)
+      net-ssh (>= 2.6.5, < 9.0.0)
+    net-sftp (4.2.1)
+      net-ssh (>= 5.0.0, < 9.0.0)
     net-smtp (0.5.1)
       net-protocol
-    net-ssh (7.3.2)
-    nio4r (2.7.5)
-    nokogiri (1.19.7)
+    net-ssh (8.3.1)
+      logger
+      openssl (>= 3.2.0)
+    nio4r (2.8.1)
+    nokogiri (1.20.0)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     oauth2 (2.0.25)
@@ -280,8 +284,8 @@ GEM
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    pdf-reader (2.16.0)
-      Ascii85 (>= 1.0, < 3.0, != 2.0.0)
+    pdf-reader (2.17.0)
+      Ascii85 (>= 1.0, < 4.0, != 2.0.0)
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
@@ -289,7 +293,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
+    prism (2.3.0)
     propshaft (1.3.2)
       actionpack (>= 7.0.0)
       activesupport (>= 7.0.0)
@@ -302,7 +306,7 @@ GEM
       byebug (~> 13.0)
       pry (>= 0.13, < 0.17)
     public_suffix (7.0.5)
-    puma (8.2.0)
+    puma (8.2.1)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (3.2.9)
@@ -349,19 +353,19 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.2.0)
+    rbs (4.4.0)
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
     redcarpet (3.6.1)
     regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     responders (3.2.0)
       actionpack (>= 7.0)
       railties (>= 7.0)
@@ -375,7 +379,7 @@ GEM
     rspec-mocks (3.13.9)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-rails (8.1.0)
+    rspec-rails (8.1.2)
       actionpack (>= 7.2)
       activesupport (>= 7.2)
       railties (>= 7.2)
@@ -431,7 +435,7 @@ GEM
     snaky_hash (2.0.11)
       hashie (>= 0.1.0, < 7)
       version_gem (~> 1.1, >= 1.1.18)
-    sshkit (1.25.0)
+    sshkit (1.25.1)
       base64
       logger
       net-scp (>= 1.1.2)
@@ -442,10 +446,10 @@ GEM
     stimulus-rails (1.3.4)
       railties (>= 6.0.0)
     strscan (3.1.8)
-    tailwindcss-rails (4.7.0)
+    tailwindcss-rails (4.7.1)
       railties (>= 7.0.0)
       tailwindcss-ruby (~> 4.0)
-    tailwindcss-ruby (4.3.3)
+    tailwindcss-ruby (4.3.5)
     thor (1.5.0)
     timeout (0.6.1)
     tpm-key_attestation (0.14.2)
@@ -463,7 +467,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     version_gem (1.1.19)
     view_component (4.25.0)
@@ -492,7 +496,7 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yard (0.9.45)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   ruby
