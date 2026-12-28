@@ -2753,6 +2753,26 @@
 - type: logical
   logical_operator: and
   operands:
+  - type: subject
+    needs: course
+    subject_needed_code: '1376'
+    subject_needed_name: ESTRUCTURAS DE DATOS Y ALGORITMOS
+  - type: logical
+    logical_operator: or
+    operands:
+    - type: subject
+      subject_needed_code: 1375P
+      subject_needed_name: CRÉDITOS NO ACUM CON PROGRAMACION IMPERATIVA
+      needs: exam
+    - type: subject
+      subject_needed_code: '1375'
+      subject_needed_name: PROGRAMACION IMPERATIVA
+      needs: exam
+  subject_code: '1377'
+  is_exam: false
+- type: logical
+  logical_operator: and
+  operands:
   - type: logical
     logical_operator: or
     operands:

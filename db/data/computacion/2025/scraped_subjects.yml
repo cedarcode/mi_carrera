@@ -338,6 +338,13 @@
   - group: I.II
     credits: 10
   has_exam: true
+'1377':
+  code: '1377'
+  name: LABORATORIO DE PROGRAMACION
+  subject_groups:
+  - group: II.V
+    credits: 5
+  has_exam: false
 158Q:
   code: 158Q
   name: GEOMETRIA Y ALGEBRA LINEAL 2
